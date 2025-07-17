@@ -107,14 +107,84 @@ Some helpful links that aided the software side:
 IMPORTANT DATA for the motor controller being used. [MXP-MD2 for myRIO]
 
 
-Tried to follow a flutter app -> WebSocket -> Arduino interface but it takes too long so we cut out the unnecessary parts.
+First steps to get wireless control.
+
+
+<img width="236" height="422" alt="image" src="https://github.com/user-attachments/assets/7e4b45a4-79dc-4a79-a2ad-dd1992364b3c" />
+
+
+
+Next to create a small app interface for our robot control.
+
+
+https://github.com/user-attachments/assets/f89260ac-8ca7-41fa-9a30-a37fe7257637
+
+
+
+
+
+
+Tried to follow a { flutter app -> WebSocket -> Arduino } interface but it takes too long so we cut out the unnecessary parts.
 Flutter app no longer in development as its just a GUI feature and can be delayed.
+
 Here is the playment for the above uncontinued development:
 * https://youtube.com/playlist?list=PLetuBGFOBUJHjF1oDIRmnRMjZUa3zQnOy&si=JCejSFiYyBr79-XB
 
 
 
 
+Now fully commited to just { Websocket -> Arduino }. We need to create a simple device to link them and adjust to our needs accordingly.
+
+
+https://github.com/user-attachments/assets/62ee8f43-e421-4b42-8f3c-c531f09769c7
+
+Here is the link to assist with creation: https://randomnerdtutorials.com/esp8266-nodemcu-websocket-server-sensor/
 
 
 
+
+We then created a pinout for the motors being used for our robot.
+
+![6131837569579731765](https://github.com/user-attachments/assets/87f2871f-a302-4ce8-a833-274731fca817)
+
+
+The WebSocket interface was development further with:
+- Joystick Controls
+- Logo
+- Camera feed background (with a minecraft video as a placeholder)
+- Small Function Buttons
+
+
+
+
+The pinout became quite the hassle so we organised it. 
+Motors were also labeled to reduce wrong wiring and help with easier debugging.
+
+
+![6133910526955210043](https://github.com/user-attachments/assets/5decb35e-b534-4529-b6ca-d2a643ca65cb)
+
+We were trying to find the correct pins for REV and FWD modes on our motor controller. 
+It took a while as we had no proper documentation.
+
+
+![6136162326768894495](https://github.com/user-attachments/assets/542baffc-486f-4d70-9be1-cb88eee4ceb6)
+
+// Motor Pins for MD2 #1 (Front Left and Right)
+const int FL_PWM = D1;  // Motor 0 PWM
+const int FL_DIR = D2;
+const int FL_DIRREV = D0;
+const int FR_PWM = D3;  // Motor 1 PWM
+const int FR_DIR = D4;
+const int FR_DIRREV = D5;
+
+// Motor Pins for MD2 #2 (Back Left and Right)
+const int BL_PWM = D6;
+const int BL_DIR = D7;
+const int BL_DIRREV = D8;
+const int BR_PWM = 10; //Follow GPIO PinOut : S3
+const int BR_DIR = 9; //Follow GPIO PinOut :S2
+const int BR_DIRREV = 8; //Follow GPIO PinOut :S1
+
+Above is the current pinout for our robot.
+
+Robot and control website app is now connected to any wifi (that we set) and remotely controllable.
