@@ -7,16 +7,20 @@ Concept Designs
 <br/><br/>
 Below are the initial designs of our robot prototype
 
-<img width="1712" height="1380" alt="1000000886" src="https://github.com/user-attachments/assets/f64c8453-1c6c-4318-8f3c-6b96f24c570e" />
+<img width="856" height="690" alt="1000000886" src="https://github.com/user-attachments/assets/f64c8453-1c6c-4318-8f3c-6b96f24c570e" />
 Our group selected option 3 due to its ease of creation and versatility.
+
 <br/><br/>
-<img width="2113" height="864" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
+<img width="1056" height="432" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
+
 This shows the mode and demonstration of how our teleoperation and autonomous system will be controlled.
 <br/><br/>
-<img width="907" height="705" alt="1000000890" src="https://github.com/user-attachments/assets/cfd67140-c2fe-4db2-ad8d-1ec4ac2fddad" />
+<img width="454" height="353" alt="1000000890" src="https://github.com/user-attachments/assets/cfd67140-c2fe-4db2-ad8d-1ec4ac2fddad" />
+
 This is the basic electrical schematic that our robot will be based on.
 <br/><br/>
 <img width="523" height="389" alt="1000000892" src="https://github.com/user-attachments/assets/617e4f8e-051f-4896-b437-fab5db199177" />
+
 And here is our plan to demonstrate the robot on the final day of EID.
 <br/><br/>
 
