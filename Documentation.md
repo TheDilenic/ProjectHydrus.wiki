@@ -65,6 +65,91 @@ These are some considerations to take note in our design.
 <br/><br/>
 Mechanical Frame and Mobility Development
 -
+=== Initial Main Goals ===
+- Decide on hull-attachment methods & movement 
+- Frame design to withstand pressure and water corrosion (min 5yr lifespan)
+- Waste collection bin placement
+- Allow for easy repairs & maintenance 
+- Design for easy module function change
+- 3D model/drawing of concept
+
+
+
+
+Early concepts for adhesion methods to ships.
+
+<img width="663" height="577" alt="Screenshot 2025-07-17 180215" src="https://github.com/user-attachments/assets/f2b27219-4be9-4ae1-8af4-9abda8051a10" />
+
+<img width="642" height="431" alt="Screenshot 2025-07-17 180237" src="https://github.com/user-attachments/assets/bf8fc3bf-583e-4860-b08c-c536483773e3" />
+
+Reference Links:
+* https://sinoeastequipment.en.made-in-china.com/product/JEfrCBnvTaYz/China-Multifunctional-Hull-Bottom-Cleaning-Robot-for-Marine-Growth-Removal.html
+* https://uosdesign.org/designshow2016/group-design-project/autonomous-hull-cleaning-robot/
+
+
+We now have decided on the movement methods. 
+We will be using tracks (example; like tank tracks) for this project.
+
+Up next, we are gonna to design hand sketched frame/body, that allows the tracks to used on the body/frame.
+
+![6235611190701179248](https://github.com/user-attachments/assets/8c7f556c-4f17-4f01-ae0a-3f566d9ed506)
+
+We also need to take account the strength of the magnetic to withstand the robot's weight and at the same time, ensure the magnet does not affect other components too.
+
+
+![6235611190701179317](https://github.com/user-attachments/assets/6e85c791-828a-4bb4-b888-c73e90eb7773)
+
+Cleaning Module + Mobility Frame design collabration. To help visualise the end product.
+
+We then changed to use magnetic wheels instead.
+
+
+![6275901596005155893](https://github.com/user-attachments/assets/5c7d8d6a-34b2-407e-bc25-275cfafb68b8)
+
+
+Finding a reliable supplier for our magnetic wheels is taking time. As we need it to fit our budget and deadlines.
+
+![Uploading 6296574802609161601.jpg…]()
+
+![Uploading 6296574802609161602.jpg…]()
+
+We have decided on Supreme Magnets to be our suppliers.
+And after a short zoom session with them, we developed a few questions.
+
+1. The shaft diameter ratio to the diameter of the magnetic wheels? Or base on our own customisation?  
+
+2. What does the function of the Disc do? 
+
+3. Could they provide the functionalities with images of the magnetic wheels on the working prototype? 
+Example: past clients magnetic wheel designs and how they put it to use ?
+
+
+We received demo-wheels for our testing and to help us gauge the dimensions we need.
+Current wheels cannot be induced using electric current. But those kind of wheels are more expensive and take longer to manufacture.
+
+https://github.com/user-attachments/assets/e6b8dd82-92d1-4267-85d0-90aca91dd01b
+
+
+
+The wheels don't affect the motor badly but the issue now is that the hole for the motor shaft is too big to translate the movement onto the wheels.
+
+
+https://github.com/user-attachments/assets/f07730cd-a082-481c-bb17-342089671608
+
+![6312067338056353011](https://github.com/user-attachments/assets/c359b26a-2142-40ba-8a09-6cc7147848d9)
+
+Planning the layout and minimum size of the robot needed.
+Additional dimensions:
+* Diameter of wheel exterior : 50mm
+* Hole diameter : 9mm
+* Motor shaft diameter: 4 mm
+
+
+
+Updated the dimensions we need for our wheels.
+
+
+
 
 
 <br/><br/>
@@ -87,23 +172,11 @@ Cleaning Modules and Manipulators Development
 We were deciding whether to go with a water jet cleaner or a simple scrapper.
 We chose the scrapper due to simplicity and the ease of demonstration on the final day. (We needed alot of water)
 
-
-
-
-
-
+<br/><br/>
+<br/><br/>
 ( place scrapper drawing and CAD designs here)
-
-
-
-
-
-
-
-
-
-
-
+<br/><br/>
+<br/><br/>
 
 
 ![6325428435853363887](https://github.com/user-attachments/assets/8b6bfa36-099d-43b4-8ec9-709ad3b6f890)
