@@ -70,28 +70,23 @@ Mechanical Frame and Mobility Development
 <br/><br/>
 Cleaning Modules and Manipulators Development
 -
-
-
-<br/><br/>
-Electrical Development
--
 === Initial Main Goals ===
-- power systems
-- electrical circuit drawing
-
-
-![6264553295976711442](https://github.com/user-attachments/assets/9a4d50f5-b89f-47ca-9623-1c593632d718)
-
-Here are the planned electronic components & their sizes
-
+- Decide on water jet/scraper methods
+- Detachable cleaning equipment
+- Waste collection bin design
+- Minimise cleaning damage on ship
+- 3D model/drawing of concept
 
 <br/><br/>
-Software Development
+Electrical and Software Development
 -
 
 === Initial Main Goals ===
 - Barnacle detection software
 - Control interface 
+- power systems
+- electrical circuit drawing
+
 
 If there is extra time:
 - automation 
@@ -101,6 +96,15 @@ Some helpful links that aided the software side:
 * https://www.youtube.com/watch?v=bkiopa5nxiE
 * https://www.tutorialspoint.com/arduino/arduino_dc_motor.htm
 * https://robu.in/arduino-pin-configuration/
+
+
+
+
+![6264553295976711442](https://github.com/user-attachments/assets/9a4d50f5-b89f-47ca-9623-1c593632d718)
+
+Here are the planned electronic components & their sizes
+
+
 
 <img width="471" height="275" alt="image" src="https://github.com/user-attachments/assets/c900e9d3-7356-4f24-9ded-2ba6feb60454" />
 
