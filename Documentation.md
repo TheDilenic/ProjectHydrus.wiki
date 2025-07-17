@@ -11,7 +11,7 @@ Below are the initial designs of our robot prototype
 Our group selected option 3 due to its ease of creation and versatility.
 
 <br/><br/>
-<img width="528" height="432" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
+<img width="704" height="288" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
 
 This shows the mode and demonstration of how our teleoperation and autonomous system will be controlled.
 <br/><br/>
