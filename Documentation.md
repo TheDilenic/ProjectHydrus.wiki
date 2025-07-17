@@ -7,11 +7,11 @@ Concept Designs
 <br/><br/>
 Below are the initial designs of our robot prototype
 
-<img width="856" height="690" alt="1000000886" src="https://github.com/user-attachments/assets/f64c8453-1c6c-4318-8f3c-6b96f24c570e" />
+<img width="428" height="345" alt="1000000886" src="https://github.com/user-attachments/assets/f64c8453-1c6c-4318-8f3c-6b96f24c570e" />
 Our group selected option 3 due to its ease of creation and versatility.
 
 <br/><br/>
-<img width="1056" height="432" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
+<img width="528" height="432" alt="1000000888" src="https://github.com/user-attachments/assets/b9858582-7653-4b3c-9e1a-7f3da30c3ac5" />
 
 This shows the mode and demonstration of how our teleoperation and autonomous system will be controlled.
 <br/><br/>
