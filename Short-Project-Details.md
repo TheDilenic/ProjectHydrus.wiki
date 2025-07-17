@@ -1,4 +1,4 @@
-Project Draft
+Draft Descriptions
 -
 * Title : Mag-Cleanse Bot: Robotic Removal of Biofouling on Ship Hull
 * Objective : We aim to create a robot that cleans a ship's hull which is faster, cost-friendly and more sustainable compared to existing solutions.
