@@ -77,6 +77,64 @@ Cleaning Modules and Manipulators Development
 - Minimise cleaning damage on ship
 - 3D model/drawing of concept
 
+
+=== Other Features to Add ===
+- Add velcro brush to the back of scrapper
+- Insert vaccuum component into the container
+- Design modular attachment as shown above
+
+
+We were deciding whether to go with a water jet cleaner or a simple scrapper.
+We chose the scrapper due to simplicity and the ease of demonstration on the final day. (We needed alot of water)
+
+
+
+
+
+
+( place scrapper drawing and CAD designs here)
+
+
+
+
+
+
+
+
+
+
+
+
+
+![6325428435853363887](https://github.com/user-attachments/assets/8b6bfa36-099d-43b4-8ec9-709ad3b6f890)
+
+Concept of our modularity design to change functions of the robot.
+Function changing is still manual based.
+
+
+![6328082824426537978](https://github.com/user-attachments/assets/fa4cf0bf-b943-4ac9-a6b4-7299a50f0352)
+
+Idea inspiration
+
+
+
+https://github.com/user-attachments/assets/6936ea55-db12-4ed0-bd2a-6e4fda9921d0
+
+Sample demonstration on SOLIDWorks of how it'll work
+
+
+![6124946968863162653](https://github.com/user-attachments/assets/b38d8753-5322-40ef-b456-75f1863168fd)
+
+
+Additional placeholder function boxes modeled to showcase ease of switching tools.
+
+
+https://github.com/user-attachments/assets/73ccc2fb-0cd7-4df6-95aa-8527fd5afc34
+
+3D Printing and testing whether dimensions are correct and are able to fit into one another.
+
+
+
 <br/><br/>
 Electrical and Software Development
 -
@@ -123,9 +181,12 @@ Next to create a small app interface for our robot control.
 
 https://github.com/user-attachments/assets/f89260ac-8ca7-41fa-9a30-a37fe7257637
 
+Finialising our electrical schematics.
 
+![6325428435853363885 (1)](https://github.com/user-attachments/assets/22676c05-783d-4bf5-bd86-ad43e7b1d09f)
+![6325428435853363886 (1)](https://github.com/user-attachments/assets/78c5b116-f4a0-4d93-af5b-1f6bb54e028c)
 
-
+Concept for connection from our flutter app to the arduino system.
 
 
 Tried to follow a { flutter app -> WebSocket -> Arduino } interface but it takes too long so we cut out the unnecessary parts.
