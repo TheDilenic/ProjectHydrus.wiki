@@ -4,7 +4,8 @@ But in the end, we decided to choose to make a barnacle cleaning robot for our p
 
 Concept Designs
 -
-<br/><br/>
+
+
 Below are the initial designs of our robot prototype.
 
 <img width="428" height="345" alt="1000000886" src="https://github.com/user-attachments/assets/f64c8453-1c6c-4318-8f3c-6b96f24c570e" />
@@ -29,3 +30,18 @@ The current features for our robot's uniqueness are:
 * Waste collection bin
 * Universal for all ship types
 * Multi-purpose functions
+
+Other ideas:
+* Main station at seaports to hold our robots
+  * Robots can be sent to ships automatically 
+  * Reduces setup time
+
+<br/><br/>
+Draft Descriptions
+-
+
+<br/><br/>
+Industry Requirements 
+-
+
+
